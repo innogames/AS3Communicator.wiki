@@ -22,8 +22,8 @@ Returns the object at the given location.
 ## getObjectProperty - (objectName:String, propertyName:String)
 Returns the specified property of the given object name (can also be array access). Please note that this will only work for primitive types like String, int, etc.
 
-## getObjectTree - ()
-Returns a very small representation of the tree structure of the current display object hierarchy
+## getObjectTree - (withProperties:Boolean)
+Returns a representation of the tree structure of the current display object hierarchy. If withProperties is set to true, it will include "all" of the publicly available properties of that element.
 
 ## help - ()
 Prints this help documentation.
