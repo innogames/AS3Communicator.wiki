@@ -7,8 +7,8 @@ Clicks on the specified object, if it can be found by the name. Use FullyQualifi
 ## countObjectsOnStage - ()
 Counts all objects on parentContainer recursively and returns that number.
 
-## findObjectByName - (name:String)
-Tries to find an object by the given name, or array access (same as for clickObject). Will include all properties.
+## findObjectByName - (name:String, properties:String|Array)
+Tries to find an object by the given name, or array access (same as for clickObject). The properties argument works the same like with getObjectTree or other methods.
 
 ## getAllObjectsAndProperties - ()
 Returns all objects that are currently on parentContainer. Will include all properties. Please note that this method can be very slow, due to the amount of data created.
